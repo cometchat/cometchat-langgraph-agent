@@ -12,8 +12,8 @@ A LangChain-compatible agent and weather tool designed for seamless integration 
 ## Installation
 
 ```sh
-git clone <this-repo>
-cd <this-repo>
+git clone https://github.com/cometchat/cometchat-langgraph-agent
+cd cometchat-langgraph-agent/
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e .
