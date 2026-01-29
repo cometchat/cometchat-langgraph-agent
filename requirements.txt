@@ -1,0 +1,15 @@
+# Core dependencies (for package usage)
+langchain-core
+langchain-openai
+langgraph
+python-dotenv
+httpx
+
+# Optional/extra dependencies (for examples, server, and testing)
+fastapi
+uvicorn
+pydantic
+pytest
+langchain
+langchain-tests
+openai

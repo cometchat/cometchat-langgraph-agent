@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.urls]
+Homepage = "https://github.com/cometchat/cometchat-langgraph-agent"
+Source = "https://github.com/cometchat/cometchat-langgraph-agent"
+
+[project]
+name = "cometchat-langgraph-agent"
+version = "0.1.0"
+description = "A LangChain-compatible weather tool and agent for CometChat integrations."
+authors = [
+    { name = "Pushpesh Singh", email = "pushpesh.singh@cometchat.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain-core",
+    "langchain-openai",
+    "langgraph",
+    "python-dotenv",
+    "httpx"
+]
+
+[project.optional-dependencies]
+fastapi = ["fastapi", "uvicorn", "pydantic"]
+
+dynamic = ["version"]
